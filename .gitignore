@@ -1,0 +1,23 @@
+# Keep local material out of the archive.
+private/
+originals/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.conf
+*.doc
+*.docx
+*.pdf
+*.zip
+*.bak
+*.swp
+*.prom
+*.db
+*.sqlite*
+prometheus.yml
+grafana.ini
+*privatekey*
+*publickey*
+*.pcap*
