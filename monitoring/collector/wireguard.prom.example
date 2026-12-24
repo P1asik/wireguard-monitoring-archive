@@ -1,0 +1,9 @@
+# HELP wireguard_handshake_age_seconds Seconds since the last handshake.
+# TYPE wireguard_handshake_age_seconds untyped
+wireguard_handshake_age_seconds{peer="peer-01"} 30
+# HELP wireguard_rx_bytes_total Received bytes for this peer.
+# TYPE wireguard_rx_bytes_total untyped
+wireguard_rx_bytes_total{peer="peer-01"} 2573396
+# HELP wireguard_tx_bytes_total Transmitted bytes for this peer.
+# TYPE wireguard_tx_bytes_total untyped
+wireguard_tx_bytes_total{peer="peer-01"} 454072

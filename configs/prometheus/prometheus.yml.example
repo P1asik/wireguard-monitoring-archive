@@ -1,0 +1,17 @@
+# Reconstructed from the final target layout.
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ['127.0.0.1:9090']
+
+  - job_name: node_exporter_server_vpn
+    static_configs:
+      - targets: ['203.0.113.1:9100']
+
+  - job_name: node_exporter_client_vpn
+    static_configs:
+      - targets: ['203.0.113.2:9100']

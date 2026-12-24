@@ -1,0 +1,8 @@
+# Reconstructed for wg setconf. The server unit sets the address.
+[Interface]
+PrivateKey = <SERVER_PRIVATE_KEY>
+ListenPort = 51820
+
+[Peer]
+PublicKey = <CLIENT_PUBLIC_KEY>
+AllowedIPs = 203.0.113.2/32
